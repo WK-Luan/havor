@@ -9,9 +9,9 @@ Official repository for the paper **"HaVoR: Video Hand Mesh Recovery via Spatiot
     <th align="center">Piano Playing</th>
   </tr>
   <tr>
-    <td><a href="assets/videos/office_documents_havor.mp4"><img src="assets/previews/office_documents_havor.gif" alt="Office documents demo" width="100%"></a></td>
-    <td><a href="assets/videos/carpenter_sanding_havor.mp4"><img src="assets/previews/carpenter_sanding_havor.gif" alt="Carpenter sanding demo" width="100%"></a></td>
-    <td><a href="assets/videos/piano_night_havor.mp4"><img src="assets/previews/piano_night_havor.gif" alt="Piano playing demo" width="100%"></a></td>
+    <td><img src="assets/previews/office_documents_havor.gif" alt="Office documents demo" width="100%"></td>
+    <td><img src="assets/previews/carpenter_sanding_havor.gif" alt="Carpenter sanding demo" width="100%"></td>
+    <td><img src="assets/previews/piano_night_havor.gif" alt="Piano playing demo" width="100%"></td>
   </tr>
 </table>
 
